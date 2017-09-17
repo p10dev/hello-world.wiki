@@ -2,7 +2,7 @@ Welcome to the hello-world wiki!
 
 
 ```scala
-   def foo
-    puts 'bar'
-   end
+   def main(args: Array[String]) = {
+      println("Testing")
+   }
 ```
